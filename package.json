@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "pnpm dev",
-    "build": "pnpm build",
-    "preview": "pnpm preview",
-    "lint": "pnpm lint",
-    "fmt": "pnpm fmt"
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "oxlint",
+    "fmt": "oxfmt"
   },
   "devDependencies": {
     "@iconify-json/ph": "^1.2.2",
