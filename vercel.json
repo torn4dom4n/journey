@@ -1,7 +1,7 @@
 {
   "name": "@torn4dom4n/journey",
   "framework": "vite",
-  "buildCommand": "vpr build",
+  "buildCommand": "pnpm build",
   "github": {
     "autoJobCancelation": true
   }
