@@ -13,20 +13,20 @@
   "devDependencies": {
     "@iconify-json/ph": "^1.2.2",
     "@iconify-json/ri": "^1.2.10",
-    "@types/node": "^26.6.6",
-    "@unocss/reset": "^66.13.0",
-    "@vitejs/plugin-vue": "^6.0.11",
-    "@vueuse/core": "^15.0.0",
-    "maplibre-gl": "^6.18.0",
+    "@types/node": "^26.6.12",
+    "@unocss/reset": "^66.15.0",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vueuse/core": "^15.1.0",
+    "maplibre-gl": "^6.23.1",
     "oxfmt": "^0.85.0",
     "oxlint": "^1.100.0",
     "tsrs": "^7.1.0",
-    "typescript": "^7.0.2",
-    "unocss": "^66.13.0",
+    "typescript": "^7.1.2",
+    "unocss": "^66.15.0",
     "unplugin-yaml": "^4.3.1",
     "vite": "^8.4.6",
-    "vue": "^3.5.45",
-    "vue-tsc": "^3.3.14"
+    "vue": "^3.5.48",
+    "vue-tsc": "^3.4.5"
   },
-  "packageManager": "pnpm@12.21.0"
+  "packageManager": "pnpm@12.31.0"
 }
