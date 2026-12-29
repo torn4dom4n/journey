@@ -5,8 +5,8 @@ Nhat Nguyen's personal journey tracker.
 ## Development
 
 ```bash
-vp install
-vp dev
+pnpm install
+pnpm dev
 ```
 
 ## License
